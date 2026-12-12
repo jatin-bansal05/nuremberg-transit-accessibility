@@ -1,0 +1,10 @@
+pandas
+numpy
+duckdb
+geopandas
+shapely
+pyproj
+folium
+streamlit
+streamlit-folium
+matplotlib
